@@ -8,7 +8,7 @@ const fixture = (n) => readFileSync(new URL(`./fixtures/${n}`, import.meta.url),
 
 test('parses the shows page', () => {
   const shows = parseShows(fixture('shows.html'));
-  assert.equal(shows.length, 8, 'footer date is not a show');
+  assert.equal(shows.length, 9, 'footer date is not a show');
   const renegade = shows.find((s) => s.venue === 'The Renegade');
   assert.deepEqual(
     { date: renegade.date, start: renegade.startTime, end: renegade.endTime, loc: renegade.location, at: renegade.startsAt },
@@ -39,9 +39,9 @@ test('drops test entries and past shows', () => {
   const shows = withoutTestEntries(parseShows(fixture('shows.html')));
   assert.ok(!shows.some((s) => s.venue === 'Test'));
   const upcoming = upcomingOnly(shows, new Date('2026-12-11T20:00:00Z'));
-  assert.deepEqual(upcoming.map((s) => s.date), ['2026-12-18', '2026-12-19', '2026-12-31']);
+  assert.deepEqual(upcoming.map((s) => s.date), ['2026-12-18', '2026-12-19', '2026-12-31', '2027-06-05']);
   // A show that started at 10pm is still "upcoming" at 1am that night.
-  assert.equal(upcomingOnly(shows, new Date('2026-12-19T06:00:00Z')).length, 3);
+  assert.equal(upcomingOnly(shows, new Date('2026-12-19T06:00:00Z')).length, 4);
 });
 
 test('notification text', () => {
@@ -51,4 +51,9 @@ test('notification text', () => {
   const many = newShowsMessage(shows.slice(0, 5));
   assert.match(many.title, /^5 new/);
   assert.match(many.body, /\+2 more in the app$/);
+});
+
+test('cleans "N/A" off private events', () => {
+  const s = parseShows(fixture('shows.html')).find((x) => x.date === '2027-06-05');
+  assert.equal(s.venue, 'Private Event');
 });

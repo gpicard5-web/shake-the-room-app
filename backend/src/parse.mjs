@@ -87,26 +87,26 @@ export function parseShows(html) {
 
     // The listing is the text between this date and the next one.
     const end = i + 1 < dates.length ? dates[i + 1].index : m.index + m[0].length + 300;
-    let rest = text.slice(m.index + m[0].length, end).replace(/\s+/g, ' ').trim();
-    rest = rest.replace(/^[,:\-|\s]+/, '');
+    // Line breaks are kept so a listing can't run on into whatever follows it.
+    const rest = text.slice(m.index + m[0].length, end)
+      .split('\n').map((l) => l.trim()).filter(Boolean).join('\n')
+      .replace(/^[,:\-|\s]+/, '');
 
     const at = rest.indexOf('@');
     if (at === -1) return; // A date that isn't a show listing (e.g. a copyright line).
 
-    const location = rest.slice(0, at).replace(/[,\-|\s]+$/, '').trim();
-    let afterAt = rest.slice(at + 1).trim();
+    const location = rest.slice(0, at).replace(/\s+/g, ' ').replace(/[,\-|\s]+$/, '').trim();
+    // The venue is on the "@" line; times are on that line or the next one.
+    const afterLines = rest.slice(at + 1).split('\n');
+    const venueLine = afterLines[0];
+    const timeText = afterLines.slice(0, 2).join(' ');
 
-    const times = [...afterAt.matchAll(TIME_RE)];
-    let venue;
-    if (times.length) {
-      venue = afterAt.slice(0, times[0].index);
-    } else {
-      // No time yet (e.g. "@TBD time TBD"): cut the venue at a "time"/"TBD" marker.
-      venue = afterAt.split(/\b(?:time\b|more info\b|tickets?\b)/i)[0];
-    }
-    venue = venue.replace(/[,\-|\s]+$/, '').replace(/\s+TBD$/i, '').trim() || 'TBD';
-    // Stop at the end of the listing line if the page ran on into other text.
-    venue = venue.split(/\s{2,}|\n/)[0].slice(0, 80);
+    const times = [...timeText.matchAll(TIME_RE)];
+    const timeInVenueLine = venueLine.search(TIME_RE);
+    let venue = timeInVenueLine >= 0 ? venueLine.slice(0, timeInVenueLine) : venueLine;
+    // "@TBD time TBD", "@VENUE MORE INFO" and similar.
+    venue = venue.split(/\b(?:time\b|more info\b|tickets?\b)/i)[0];
+    venue = venue.replace(/[,\-|\s]+$/, '').replace(/\s+(TBD|N\/A)$/i, '').trim().slice(0, 80) || 'TBD';
 
     const startTime = times[0] ? to24h(times[0][1], times[0][2], times[0][3]) : null;
     const endTime = times[1] ? to24h(times[1][1], times[1][2], times[1][3]) : null;
