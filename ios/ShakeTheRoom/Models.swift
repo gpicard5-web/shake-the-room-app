@@ -1,0 +1,78 @@
+import Foundation
+
+struct Show: Codable, Identifiable, Hashable {
+    let id: String
+    let date: String          // "2026-12-18", the show's local date
+    let startTime: String?    // "22:00", local to the venue
+    let endTime: String?
+    let startsAt: Date        // exact start, with the venue's time zone applied
+    let timeZone: String
+    let venue: String
+    let location: String
+    let tbd: Bool
+
+    var zone: TimeZone { TimeZone(identifier: timeZone) ?? .current }
+
+    var dayText: String { format("EEE") }
+    var monthText: String { format("MMM").uppercased() }
+    var dayNumber: String { format("d") }
+    var longDate: String { format("EEEE, MMMM d") }
+
+    var timeText: String {
+        guard let startTime else { return "Time TBA" }
+        let start = Self.prettyTime(startTime)
+        guard let endTime else { return start }
+        return "\(start) – \(Self.prettyTime(endTime))"
+    }
+
+    var displayVenue: String { venue == "TBD" ? "Venue to be announced" : venue }
+
+    var mapsURL: URL? {
+        guard venue != "TBD" else { return nil }
+        var c = URLComponents(string: "https://maps.apple.com/")!
+        c.queryItems = [URLQueryItem(name: "q", value: "\(venue), \(location)")]
+        return c.url
+    }
+
+    private func format(_ pattern: String) -> String {
+        let f = DateFormatter()
+        f.locale = Locale(identifier: "en_US")
+        f.timeZone = zone
+        f.dateFormat = pattern
+        return f.string(from: startsAt)
+    }
+
+    static func prettyTime(_ hhmm: String) -> String {
+        let parts = hhmm.split(separator: ":").compactMap { Int($0) }
+        guard parts.count == 2 else { return hhmm }
+        let (h, m) = (parts[0], parts[1])
+        let suffix = h >= 12 ? "pm" : "am"
+        let h12 = h % 12 == 0 ? 12 : h % 12
+        return m == 0 ? "\(h12)\(suffix)" : String(format: "%d:%02d%@", h12, m, suffix)
+    }
+}
+
+struct ShowsFeed: Codable {
+    let updatedAt: Date
+    let shows: [Show]
+}
+
+struct BandInfo: Codable {
+    struct Link: Codable, Hashable {
+        let title: String
+        let url: URL
+    }
+    let name: String
+    let tagline: String?
+    let bio: String
+    let photoURL: URL?
+    let links: [Link]
+
+    static let fallback = BandInfo(
+        name: "Shake The Room",
+        tagline: "Maryland's cover band shaking up your playlist.",
+        bio: "Shake The Room is a Maryland cover band shaking up your playlist.",
+        photoURL: URL(string: "https://www.shaketheroomband.com/images/bandpicnew.png"),
+        links: [.init(title: "Website", url: Config.websiteURL)]
+    )
+}

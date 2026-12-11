@@ -1,0 +1,11 @@
+{
+  "name": "Shake The Room",
+  "tagline": "Maryland's cover band shaking up your playlist.",
+  "bio": "Shake The Room is a Maryland cover band shaking up your playlist. REPLACE THIS with the band's full bio. Edit feed/band.json and the app picks it up on next launch, no App Store update needed.",
+  "photoURL": "https://www.shaketheroomband.com/images/bandpicnew.png",
+  "links": [
+    { "title": "Website", "url": "https://www.shaketheroomband.com" },
+    { "title": "All Shows", "url": "https://www.shaketheroomband.com/shows.html" },
+    { "title": "Videos", "url": "https://www.shaketheroomband.com/video-home.html" }
+  ]
+}
