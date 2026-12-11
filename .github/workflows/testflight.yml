@@ -16,13 +16,19 @@ concurrency:
 
 jobs:
   upload:
-    runs-on: macos-15
+    runs-on: macos-26
     env:
       TEAM_ID: 7C9XCHC63G
       ASC_KEY_ID: MTZMPR96MH
       ASC_ISSUER_ID: 906e8a55-61cb-4553-a406-14c75f852ccb
     steps:
       - uses: actions/checkout@v4
+      - name: Use the newest Xcode (Apple requires a recent SDK for uploads)
+        run: |
+          XCODE=$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)
+          echo "Using $XCODE"
+          sudo xcode-select -s "$XCODE"
+          xcodebuild -version
       - name: Generate the Xcode project
         run: |
           brew install xcodegen
