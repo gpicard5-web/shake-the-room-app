@@ -3,10 +3,9 @@ name: Send app to TestFlight
 # Builds a signed copy of the app on a GitHub Mac and uploads it to
 # App Store Connect. Run it from the Actions tab ("Run workflow").
 #
-# Secrets needed (Settings > Secrets and variables > Actions):
-#   ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8   App Store Connect API key
-#   TEAM_ID                                 Apple Developer Team ID
-#   GOOGLE_SERVICE_INFO_PLIST               Firebase config (for push alerts)
+# The IDs below aren't secret on their own. The key file is, so it lives in
+# the ASC_KEY_P8 secret (Settings > Secrets and variables > Actions).
+# GOOGLE_SERVICE_INFO_PLIST (Firebase config) turns on push alerts.
 
 on:
   workflow_dispatch: {}
@@ -19,7 +18,9 @@ jobs:
   upload:
     runs-on: macos-15
     env:
-      TEAM_ID: ${{ secrets.TEAM_ID }}
+      TEAM_ID: 7C9XCHC63G
+      ASC_KEY_ID: MTZMPR96MH
+      ASC_ISSUER_ID: 906e8a55-61cb-4553-a406-14c75f852ccb
     steps:
       - uses: actions/checkout@v4
       - name: Generate the Xcode project
@@ -50,8 +51,8 @@ jobs:
             -archivePath "$RUNNER_TEMP/STR.xcarchive" \
             -allowProvisioningUpdates \
             -authenticationKeyPath "$RUNNER_TEMP/keys/AuthKey.p8" \
-            -authenticationKeyID "${{ secrets.ASC_KEY_ID }}" \
-            -authenticationKeyIssuerID "${{ secrets.ASC_ISSUER_ID }}" \
+            -authenticationKeyID "$ASC_KEY_ID" \
+            -authenticationKeyIssuerID "$ASC_ISSUER_ID" \
             -skipPackagePluginValidation -skipMacroValidation \
             DEVELOPMENT_TEAM="$TEAM_ID" CODE_SIGN_STYLE=Automatic \
             CURRENT_PROJECT_VERSION="${{ github.run_number }}"
@@ -74,8 +75,8 @@ jobs:
             -exportPath "$RUNNER_TEMP/export" \
             -allowProvisioningUpdates \
             -authenticationKeyPath "$RUNNER_TEMP/keys/AuthKey.p8" \
-            -authenticationKeyID "${{ secrets.ASC_KEY_ID }}" \
-            -authenticationKeyIssuerID "${{ secrets.ASC_ISSUER_ID }}"
+            -authenticationKeyID "$ASC_KEY_ID" \
+            -authenticationKeyIssuerID "$ASC_ISSUER_ID"
       - name: Remove the key
         if: always()
         run: rm -rf "$RUNNER_TEMP/keys"
