@@ -6,6 +6,9 @@ on:
     paths: ["ios/**", ".github/workflows/build-ios.yml"]
   workflow_dispatch: {}
 
+permissions:
+  contents: write
+
 concurrency:
   group: build-ios
   cancel-in-progress: true
@@ -60,7 +63,10 @@ jobs:
           shot 2-show-detail -openFirstShow YES
           shot 3-the-band -startTab band
           shot 4-alerts -startTab alerts
-      - uses: actions/upload-artifact@v4
-        with:
-          name: screenshots
-          path: screenshots/
+      - name: Save screenshots to the "screenshots" branch
+        run: |
+          cd screenshots
+          git init -q -b screenshots
+          git add .
+          git -c user.name=build -c user.email=build@users.noreply.github.com commit -qm "Screenshots for ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" screenshots
