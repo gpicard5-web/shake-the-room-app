@@ -20,22 +20,22 @@ struct RootView: View {
     }
 }
 
-/// The band logo from the asset catalog, or a text wordmark until one is added.
+/// The band logo, as wide as the screen allows, or a text wordmark if the
+/// image is missing.
 struct BandLogo: View {
-    var height: CGFloat = 80
-
     var body: some View {
         if UIImage(named: "Logo") != nil {
             Image("Logo")
                 .resizable()
                 .scaledToFit()
-                .frame(height: height)
+                .frame(maxWidth: .infinity)
+                .accessibilityLabel("Shake The Room")
         } else {
             Text("SHAKE THE ROOM")
-                .font(.system(size: height * 0.32, weight: .black))
+                .font(.system(size: 40, weight: .black))
                 .italic()
                 .foregroundStyle(Color.accentColor)
-                .frame(height: height)
+                .frame(maxWidth: .infinity)
         }
     }
 }

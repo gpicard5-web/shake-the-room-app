@@ -7,7 +7,7 @@ struct AboutView: View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 20) {
-                    BandLogo(height: 110).padding(.top, 8)
+                    BandLogo().padding(.top, 8)
 
                     if let photo = store.band.photoURL {
                         AsyncImage(url: photo) { image in

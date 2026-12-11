@@ -10,8 +10,9 @@ struct ShowsView: View {
         NavigationStack(path: $path) {
             List {
                 Section {
-                    BandLogo(height: 90)
-                        .frame(maxWidth: .infinity)
+                    BandLogo()
+                        .padding(.horizontal, 4)
+                        .listRowInsets(EdgeInsets())
                         .listRowBackground(Color.clear)
                 }
 
