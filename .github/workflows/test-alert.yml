@@ -1,0 +1,22 @@
+name: Send a test alert
+
+on:
+  workflow_dispatch:
+    inputs:
+      message:
+        description: "Alert text"
+        required: false
+        default: "Alerts are working! You'll hear from us when new shows are announced."
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node backend/src/send-test.mjs
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          MESSAGE: ${{ inputs.message }}
