@@ -1,0 +1,52 @@
+# Builds the app, signs it for the App Store and uploads it to TestFlight.
+# Run by .github/workflows/testflight.yml on a GitHub Mac.
+#
+# GitHub's Macs start empty every time, so each run makes a fresh
+# distribution certificate through the App Store Connect API key, uses it,
+# and revokes it at the end. Apps already uploaded are not affected.
+
+default_platform(:ios)
+
+platform :ios do
+  lane :beta do
+    api_key = app_store_connect_api_key(
+      key_id: ENV.fetch("ASC_KEY_ID"),
+      issuer_id: ENV.fetch("ASC_ISSUER_ID"),
+      key_filepath: ENV.fetch("ASC_KEY_PATH"),
+    )
+    keychain = "ci-signing"
+    create_keychain(name: keychain, password: "ci", default_keychain: true,
+                    unlock: true, timeout: 3600, lock_when_sleeps: false)
+    cert_id = nil
+    begin
+      get_certificates(api_key: api_key, keychain_path: "~/Library/Keychains/#{keychain}-db",
+                       keychain_password: "ci", output_path: ENV.fetch("RUNNER_TEMP"))
+      cert_id = lane_context[SharedValues::CERT_CERTIFICATE_ID]
+      get_provisioning_profile(api_key: api_key, app_identifier: "com.shaketheroomband.app",
+                               force: true, output_path: ENV.fetch("RUNNER_TEMP"))
+      update_code_signing_settings(
+        path: "ShakeTheRoom.xcodeproj", use_automatic_signing: false,
+        team_id: ENV.fetch("TEAM_ID"), code_sign_identity: "Apple Distribution",
+        profile_name: lane_context[SharedValues::SIGH_NAME], targets: ["ShakeTheRoom"],
+      )
+      build_app(
+        project: "ShakeTheRoom.xcodeproj", scheme: "ShakeTheRoom",
+        export_method: "app-store", output_directory: ENV.fetch("RUNNER_TEMP"),
+        xcargs: "-skipPackagePluginValidation -skipMacroValidation CURRENT_PROJECT_VERSION=#{ENV.fetch('BUILD_NUMBER')}",
+        export_options: { provisioningProfiles: {
+          "com.shaketheroomband.app" => lane_context[SharedValues::SIGH_NAME] } },
+      )
+      upload_to_testflight(api_key: api_key, skip_waiting_for_build_processing: true)
+    ensure
+      if cert_id
+        begin
+          Spaceship::ConnectAPI::Certificate.get(certificate_id: cert_id).delete!
+          UI.message("Revoked the temporary signing certificate.")
+        rescue => e
+          UI.important("Couldn't revoke certificate #{cert_id}: #{e.message}")
+        end
+      end
+      delete_keychain(name: keychain) rescue nil
+    end
+  end
+end
