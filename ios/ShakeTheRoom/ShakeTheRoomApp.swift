@@ -29,8 +29,12 @@ struct ShakeTheRoomApp: App {
 final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCenterDelegate, MessagingDelegate {
     func application(_ application: UIApplication,
                      didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil) -> Bool {
-        FirebaseApp.configure()
-        Messaging.messaging().delegate = self
+        // Firebase needs GoogleService-Info.plist; without it (preview builds)
+        // the app still runs, just without "new show" pushes.
+        if Bundle.main.path(forResource: "GoogleService-Info", ofType: "plist") != nil {
+            FirebaseApp.configure()
+            Messaging.messaging().delegate = self
+        }
         UNUserNotificationCenter.current().delegate = self
         application.registerForRemoteNotifications()
 
@@ -43,6 +47,7 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
     // Hand the APNs device token to Firebase (method swizzling is turned off in Info.plist).
     func application(_ application: UIApplication,
                      didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {
+        guard FirebaseApp.app() != nil else { return }
         Messaging.messaging().apnsToken = deviceToken
     }
 

@@ -4,9 +4,10 @@ import UserNotifications
 struct ShowsView: View {
     @Environment(ShowStore.self) private var store
     @State private var notificationsUndecided = false
+    @State private var path: [Show] = []
 
     var body: some View {
-        NavigationStack {
+        NavigationStack(path: $path) {
             List {
                 Section {
                     BandLogo(height: 90)
@@ -44,7 +45,14 @@ struct ShowsView: View {
             .navigationBarTitleDisplayMode(.inline)
             .navigationDestination(for: Show.self) { ShowDetailView(show: $0) }
             .refreshable { await store.refresh() }
-            .task { await checkPermission() }
+            .task {
+                await checkPermission()
+                // Screenshot mode: `-openFirstShow YES` opens the first show.
+                if UserDefaults.standard.bool(forKey: "openFirstShow") {
+                    if store.upcoming.isEmpty { await store.refresh() }
+                    if let first = store.upcoming.first { path = [first] }
+                }
+            }
         }
     }
 

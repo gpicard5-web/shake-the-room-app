@@ -1,14 +1,21 @@
 import SwiftUI
 
 struct RootView: View {
+    /// Launch with `-startTab band` (or `alerts`) to open on another tab;
+    /// used for taking screenshots.
+    @State private var tab = UserDefaults.standard.string(forKey: "startTab") ?? "shows"
+
     var body: some View {
-        TabView {
+        TabView(selection: $tab) {
             ShowsView()
                 .tabItem { Label("Shows", systemImage: "music.mic") }
+                .tag("shows")
             AboutView()
                 .tabItem { Label("The Band", systemImage: "person.3.fill") }
+                .tag("band")
             NotificationSettingsView()
                 .tabItem { Label("Alerts", systemImage: "bell.badge.fill") }
+                .tag("alerts")
         }
     }
 }

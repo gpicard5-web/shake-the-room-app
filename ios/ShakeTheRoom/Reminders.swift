@@ -1,5 +1,6 @@
 import Foundation
 import UserNotifications
+import FirebaseCore
 import FirebaseMessaging
 
 /// Notification settings and on-device show reminders.
@@ -40,6 +41,7 @@ final class Reminders {
     }
 
     func updateTopicSubscription() {
+        guard FirebaseApp.app() != nil else { return }
         let messaging = Messaging.messaging()
         if newShowAlerts {
             messaging.subscribe(toTopic: Config.newShowsTopic)
