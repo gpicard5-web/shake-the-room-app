@@ -1,11 +1,20 @@
 {
   "name": "Shake The Room",
-  "tagline": "Maryland's cover band shaking up your playlist.",
-  "bio": "Shake The Room is a Maryland cover band shaking up your playlist. REPLACE THIS with the band's full bio. Edit feed/band.json and the app picks it up on next launch, no App Store update needed.",
+  "tagline": "Shaking up your playlist! Any decade, any genre, we make it rock!",
+  "bio": "Shake The Room delivers a supercharged mix of iconic hits from the 90s and 00s along with a sampling of classic party tracks. Our deep catalog contains an extensive variety of songs from the rock, pop & country genres which are delivered with a rock edge. Every performance is customized to fit the venue and connect with the crowd and our dynamic stage presence makes every STR show a one-of-a-kind experience!",
   "photoURL": "https://www.shaketheroomband.com/images/bandpicnew.png",
   "links": [
-    { "title": "Website", "url": "https://www.shaketheroomband.com" },
-    { "title": "All Shows", "url": "https://www.shaketheroomband.com/shows.html" },
-    { "title": "Videos", "url": "https://www.shaketheroomband.com/video-home.html" }
+    {
+      "title": "Website",
+      "url": "https://www.shaketheroomband.com"
+    },
+    {
+      "title": "All Shows",
+      "url": "https://www.shaketheroomband.com/shows.html"
+    },
+    {
+      "title": "Videos",
+      "url": "https://www.shaketheroomband.com/video-home.html"
+    }
   ]
 }

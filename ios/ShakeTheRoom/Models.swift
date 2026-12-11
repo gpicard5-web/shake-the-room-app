@@ -70,8 +70,8 @@ struct BandInfo: Codable {
 
     static let fallback = BandInfo(
         name: "Shake The Room",
-        tagline: "Maryland's cover band shaking up your playlist.",
-        bio: "Shake The Room is a Maryland cover band shaking up your playlist.",
+        tagline: "Shaking up your playlist! Any decade, any genre, we make it rock!",
+        bio: "Shake The Room delivers a supercharged mix of iconic hits from the 90s and 00s along with a sampling of classic party tracks. Our deep catalog contains an extensive variety of songs from the rock, pop & country genres which are delivered with a rock edge. Every performance is customized to fit the venue and connect with the crowd and our dynamic stage presence makes every STR show a one-of-a-kind experience!",
         photoURL: URL(string: "https://www.shaketheroomband.com/images/bandpicnew.png"),
         links: [.init(title: "Website", url: Config.websiteURL)]
     )
