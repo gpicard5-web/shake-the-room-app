@@ -1,0 +1,45 @@
+name: Update App Store listing
+
+# Uploads the listing text (ios/fastlane/metadata) and the latest simulator
+# screenshots to App Store Connect. Tick "submit" to also send the newest
+# TestFlight build to Apple for review.
+
+on:
+  workflow_dispatch:
+    inputs:
+      submit:
+        description: "Submit the newest build for App Review"
+        type: boolean
+        default: false
+
+jobs:
+  deliver:
+    runs-on: macos-26
+    env:
+      ASC_KEY_ID: MTZMPR96MH
+      ASC_ISSUER_ID: 906e8a55-61cb-4553-a406-14c75f852ccb
+      SUBMIT: ${{ inputs.submit }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the latest screenshots
+        run: |
+          mkdir -p ios/fastlane/screenshots/en-US
+          git fetch --depth 1 origin screenshots
+          for f in 1-shows 2-show-detail 3-the-band 4-alerts; do
+            git show "origin/screenshots:$f.png" > "ios/fastlane/screenshots/en-US/$f.png"
+          done
+          sips -g pixelWidth -g pixelHeight ios/fastlane/screenshots/en-US/*.png
+      - name: Save the App Store Connect key
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/keys"
+          printf '%s' "$ASC_KEY_P8" > "$RUNNER_TEMP/keys/AuthKey.p8"
+      - name: Upload listing
+        working-directory: ios
+        env:
+          ASC_KEY_PATH: ${{ runner.temp }}/keys/AuthKey.p8
+        run: fastlane store
+      - name: Remove the key
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/keys"

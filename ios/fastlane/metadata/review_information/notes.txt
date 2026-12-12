@@ -1,0 +1,1 @@
+No login is needed. The Shows tab lists upcoming shows from shaketheroomband.com. Tap Turn On Alerts to allow notifications. New-show alerts are sent when the band adds a show to its website, and show-day reminders are scheduled on the device.
