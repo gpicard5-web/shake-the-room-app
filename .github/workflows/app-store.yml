@@ -21,6 +21,8 @@ jobs:
       SUBMIT: ${{ inputs.submit }}
     steps:
       - uses: actions/checkout@v4
+      - name: Check the privacy policy page is live
+        run: curl -fsS -o /dev/null -w "privacy page HTTP %{http_code}\n" https://gpicard5-web.github.io/shake-the-room-app/privacy.html
       - name: Get the latest screenshots
         run: |
           mkdir -p ios/fastlane/screenshots/en-US
