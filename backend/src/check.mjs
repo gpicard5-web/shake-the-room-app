@@ -16,6 +16,7 @@ import path from 'node:path';
 import { parseShows, upcomingOnly, withoutTestEntries } from './parse.mjs';
 import { newShowsMessage } from './notify-text.mjs';
 import { sendTopicNotification } from './fcm.mjs';
+import { parseSongs, SONG_FILTERS } from './songs.mjs';
 
 const args = process.argv.slice(2);
 const dryRun = args.includes('--dry-run');
@@ -25,6 +26,31 @@ const SHOWS_URL = process.env.SHOWS_URL || 'https://www.shaketheroomband.com/sho
 const FEED_DIR = process.env.FEED_DIR || 'feed';
 const FEED_FILE = path.join(FEED_DIR, 'shows.json');
 const TOPIC = 'new-shows';
+const SONGS_URL = process.env.SONGS_URL || 'https://www.shaketheroomband.com/songs.html';
+const SONGS_FILE = path.join(FEED_DIR, 'songs.json');
+
+/** Refreshes feed/songs.json from the website's songlist. Never fails the run. */
+async function updateSongs() {
+  if (fileArg) return;
+  try {
+    const res = await fetch(SONGS_URL, { headers: { 'user-agent': 'ShakeTheRoomApp-ShowChecker/1.0' } });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const songs = parseSongs(await res.text());
+    if (songs.length < 10) throw new Error(`only ${songs.length} songs found`);
+    let old = null;
+    try { old = JSON.parse(await readFile(SONGS_FILE, 'utf8')); } catch {}
+    if (JSON.stringify(old?.songs) === JSON.stringify(songs)) {
+      return console.log(`Songlist: ${songs.length} songs, unchanged.`);
+    }
+    await mkdir(FEED_DIR, { recursive: true });
+    await writeFile(SONGS_FILE, JSON.stringify({
+      source: SONGS_URL, updatedAt: new Date().toISOString(), filters: SONG_FILTERS, songs,
+    }, null, 2) + '\n');
+    console.log(`Songlist: ${songs.length} songs, updated.`);
+  } catch (err) {
+    console.log(`Songlist not updated: ${err.message}`);
+  }
+}
 
 async function loadHtml() {
   if (fileArg) return readFile(fileArg, 'utf8');
@@ -44,6 +70,7 @@ async function loadPrevious() {
 }
 
 async function main() {
+  await updateSongs();
   const html = await loadHtml();
   const all = withoutTestEntries(parseShows(html));
   const shows = upcomingOnly(all);
