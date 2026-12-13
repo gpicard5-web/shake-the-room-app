@@ -11,6 +11,10 @@ on:
         description: "Submit the newest build for App Review"
         type: boolean
         default: false
+      status_only:
+        description: "Only show the review status"
+        type: boolean
+        default: false
 
 jobs:
   deliver:
@@ -22,8 +26,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Check the privacy policy page is live
+        if: ${{ !inputs.status_only }}
         run: curl -fsS -o /dev/null -w "privacy page HTTP %{http_code}\n" https://gpicard5-web.github.io/shake-the-room-app/privacy.html
       - name: Get the latest screenshots
+        if: ${{ !inputs.status_only }}
         run: |
           mkdir -p ios/fastlane/screenshots/en-US
           git fetch --depth 1 origin screenshots
@@ -41,7 +47,8 @@ jobs:
         working-directory: ios
         env:
           ASC_KEY_PATH: ${{ runner.temp }}/keys/AuthKey.p8
-        run: fastlane store
+        run: |
+          if [ "${{ inputs.status_only }}" = "true" ]; then fastlane status; else fastlane store; fi
       - name: Remove the key
         if: always()
         run: rm -rf "$RUNNER_TEMP/keys"

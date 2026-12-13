@@ -79,4 +79,17 @@ platform :ios do
       },
     )
   end
+
+  # Prints the App Store review status of each version.
+  lane :status do
+    app_store_connect_api_key(
+      key_id: ENV.fetch("ASC_KEY_ID"),
+      issuer_id: ENV.fetch("ASC_ISSUER_ID"),
+      key_filepath: ENV.fetch("ASC_KEY_PATH"),
+    )
+    app = Spaceship::ConnectAPI::App.find("com.shaketheroomband.app")
+    app.get_app_store_versions.each do |v|
+      UI.important("VERSION #{v.version_string}: #{v.app_store_state}")
+    end
+  end
 end
