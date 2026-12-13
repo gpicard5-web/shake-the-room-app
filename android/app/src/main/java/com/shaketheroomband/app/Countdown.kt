@@ -44,9 +44,9 @@ fun CountdownCard(show: Show, onTap: () -> Unit) {
             val total = (seconds + 59) / 60 // round minutes up
             val d = total / 1440; val h = (total % 1440) / 60; val m = total % 60
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                Unit(d, if (d == 1L) "DAY" else "DAYS")
-                Unit(h, if (h == 1L) "HOUR" else "HOURS")
-                Unit(m, if (m == 1L) "MIN" else "MINS")
+                CountBox(d, if (d == 1L) "DAY" else "DAYS")
+                CountBox(h, if (h == 1L) "HOUR" else "HOURS")
+                CountBox(m, if (m == 1L) "MIN" else "MINS")
             }
         } else {
             Text("ON STAGE NOW!", color = Pink, fontWeight = FontWeight.Black, fontStyle = FontStyle.Italic, fontSize = 28.sp)
@@ -60,7 +60,7 @@ fun CountdownCard(show: Show, onTap: () -> Unit) {
 }
 
 @Composable
-private fun RowScope.Unit(value: Long, label: String) {
+private fun RowScope.CountBox(value: Long, label: String) {
     Column(
         Modifier.weight(1f).clip(RoundedCornerShape(14.dp)).background(Pink.copy(alpha = 0.15f))
             .border(1.dp, Pink.copy(alpha = 0.6f), RoundedCornerShape(14.dp)).padding(vertical = 10.dp),
