@@ -1,0 +1,1759 @@
+{
+  "source": "https://www.shaketheroomband.com/songs.html",
+  "updatedAt": "2026-12-13T14:21:18.312Z",
+  "filters": [
+    {
+      "id": "all",
+      "label": "All"
+    },
+    {
+      "id": "2000",
+      "label": "2000-Pres"
+    },
+    {
+      "id": "1990",
+      "label": "1990's"
+    },
+    {
+      "id": "1980",
+      "label": "1980's"
+    },
+    {
+      "id": "1970",
+      "label": "60's-70's"
+    },
+    {
+      "id": "country",
+      "label": "Country"
+    },
+    {
+      "id": "additional",
+      "label": "Additional"
+    }
+  ],
+  "songs": [
+    {
+      "artist": "4 Non-Blondes",
+      "title": "What’s Up",
+      "display": "4 Non-Blondes - What’s Up",
+      "categories": [
+        "1990"
+      ]
+    },
+    {
+      "artist": "AC/DC",
+      "title": "Dirty Deeds",
+      "display": "AC/DC - Dirty Deeds",
+      "categories": [
+        "1970"
+      ]
+    },
+    {
+      "artist": "AC/DC",
+      "title": "Highway To Hell",
+      "display": "AC/DC - Highway To Hell",
+      "categories": [
+        "1970"
+      ]
+    },
+    {
+      "artist": "Alanis Morissette",
+      "title": "You Oughta Know",
+      "display": "Alanis Morissette - You Oughta Know",
+      "categories": [
+        "1990"
+      ]
+    },
+    {
+      "artist": "Alice In Chains",
+      "title": "Man In The Box",
+      "display": "Alice In Chains - Man In The Box",
+      "categories": [
+        "1990"
+      ]
+    },
+    {
+      "artist": "Avril Lavigne",
+      "title": "Sk8r Boi",
+      "display": "Avril Lavigne - Sk8r Boi",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Backstreet Boys",
+      "title": "I Want It That Way",
+      "display": "Backstreet Boys - I Want It That Way",
+      "categories": [
+        "1990"
+      ]
+    },
+    {
+      "artist": "Beastie Boys",
+      "title": "Fight For Your Right",
+      "display": "Beastie Boys - Fight For Your Right",
+      "categories": [
+        "1980"
+      ]
+    },
+    {
+      "artist": "Billy Idol",
+      "title": "Rebel Yell",
+      "display": "Billy Idol - Rebel Yell",
+      "categories": [
+        "1980"
+      ]
+    },
+    {
+      "artist": "Big & Rich",
+      "title": "Save A Horse",
+      "display": "Big & Rich - Save A Horse",
+      "categories": [
+        "country"
+      ]
+    },
+    {
+      "artist": "Blink 182",
+      "title": "All The Small Things",
+      "display": "Blink 182 - All The Small Things",
+      "categories": [
+        "1990"
+      ]
+    },
+    {
+      "artist": "Blink 182",
+      "title": "What's My Age Again",
+      "display": "Blink 182 - What's My Age Again",
+      "categories": [
+        "1990"
+      ]
+    },
+    {
+      "artist": "Blondie",
+      "title": "Heart Of Glass",
+      "display": "Blondie - Heart Of Glass",
+      "categories": [
+        "1970"
+      ]
+    },
+    {
+      "artist": "Bush",
+      "title": "Machinehead",
+      "display": "Bush - Machinehead",
+      "categories": [
+        "1990"
+      ]
+    },
+    {
+      "artist": "Carly Simon",
+      "title": "You're So Vain",
+      "display": "Carly Simon - You're So Vain",
+      "categories": [
+        "1970"
+      ]
+    },
+    {
+      "artist": "Carrie Underwood",
+      "title": "Before He Cheats",
+      "display": "Carrie Underwood - Before He Cheats",
+      "categories": [
+        "country"
+      ]
+    },
+    {
+      "artist": "Chappell Roan",
+      "title": "Hot To Go!",
+      "display": "Chappell Roan - Hot To Go!",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Chappell Roan",
+      "title": "Pink Pony Club",
+      "display": "Chappell Roan - Pink Pony Club",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Cranberries",
+      "title": "Zombie",
+      "display": "Cranberries - Zombie",
+      "categories": [
+        "1990"
+      ]
+    },
+    {
+      "artist": "Creed",
+      "title": "Higher",
+      "display": "Creed - Higher",
+      "categories": [
+        "1990"
+      ]
+    },
+    {
+      "artist": "Disturbed",
+      "title": "Down With The Sickness",
+      "display": "Disturbed - Down With The Sickness",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Dolly Parton",
+      "title": "Jolene",
+      "display": "Dolly Parton - Jolene",
+      "categories": [
+        "country"
+      ]
+    },
+    {
+      "artist": "Don Henley",
+      "title": "Dirty Laundry",
+      "display": "Don Henley - Dirty Laundry",
+      "categories": [
+        "1980"
+      ]
+    },
+    {
+      "artist": "Dua Lipa",
+      "title": "Levitating",
+      "display": "Dua Lipa - Levitating",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Elle King",
+      "title": "Ex’s and Oh’s",
+      "display": "Elle King - Ex’s and Oh’s",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Evanescence",
+      "title": "Bring Me To Life",
+      "display": "Evanescence - Bring Me To Life",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Fall Out Boy",
+      "title": "Sugar We're Going Down",
+      "display": "Fall Out Boy - Sugar We're Going Down",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Fountains Of Wayne",
+      "title": "Stacey's Mom",
+      "display": "Fountains Of Wayne - Stacey's Mom",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Gavin DeGraw",
+      "title": "I Don't Wanna Be",
+      "display": "Gavin DeGraw - I Don't Wanna Be",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Good Charlotte",
+      "title": "The Anthem",
+      "display": "Good Charlotte - The Anthem",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Green Day",
+      "title": "Basket Case",
+      "display": "Green Day - Basket Case",
+      "categories": [
+        "1990"
+      ]
+    },
+    {
+      "artist": "Green Day",
+      "title": "Holiday",
+      "display": "Green Day - Holiday",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Green Day",
+      "title": "Longview",
+      "display": "Green Day - Longview",
+      "categories": [
+        "1990"
+      ]
+    },
+    {
+      "artist": "Gretchen Wilson",
+      "title": "Here For The Party",
+      "display": "Gretchen Wilson - Here For The Party",
+      "categories": [
+        "country"
+      ]
+    },
+    {
+      "artist": "Guns N' Roses",
+      "title": "Paradise City",
+      "display": "Guns N' Roses - Paradise City",
+      "categories": [
+        "1980"
+      ]
+    },
+    {
+      "artist": "Harvey Danger",
+      "title": "Flagpole Sitta",
+      "display": "Harvey Danger - Flagpole Sitta",
+      "categories": [
+        "1990"
+      ]
+    },
+    {
+      "artist": "Heart",
+      "title": "Barracuda",
+      "display": "Heart - Barracuda",
+      "categories": [
+        "1970"
+      ]
+    },
+    {
+      "artist": "Icona Pop",
+      "title": "I Love It",
+      "display": "Icona Pop - I Love It",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Janis Joplin",
+      "title": "Piece Of My Heart",
+      "display": "Janis Joplin - Piece Of My Heart",
+      "categories": [
+        "1970"
+      ]
+    },
+    {
+      "artist": "Jet",
+      "title": "Are You Gonna Be My Girl",
+      "display": "Jet - Are You Gonna Be My Girl",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Jimmy Eat World",
+      "title": "The Middle",
+      "display": "Jimmy Eat World - The Middle",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Joan Jett",
+      "title": "I Hate Myself For Loving You",
+      "display": "Joan Jett - I Hate Myself For Loving You",
+      "categories": [
+        "1980"
+      ]
+    },
+    {
+      "artist": "Journey",
+      "title": "Don't Stop Believing",
+      "display": "Journey - Don't Stop Believing",
+      "categories": [
+        "1980"
+      ]
+    },
+    {
+      "artist": "Judas Priest",
+      "title": "Breaking The Law",
+      "display": "Judas Priest - Breaking The Law",
+      "categories": [
+        "1980"
+      ]
+    },
+    {
+      "artist": "The Killers",
+      "title": "Mr. Brightside",
+      "display": "The Killers - Mr. Brightside",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Kings of Leon",
+      "title": "Sex on Fire",
+      "display": "Kings of Leon - Sex on Fire",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Led Zeppelin",
+      "title": "Immigrant Song",
+      "display": "Led Zeppelin - Immigrant Song",
+      "categories": [
+        "1970"
+      ]
+    },
+    {
+      "artist": "Limp Bizkit",
+      "title": "Break Stuff",
+      "display": "Limp Bizkit - Break Stuff",
+      "categories": [
+        "1990"
+      ]
+    },
+    {
+      "artist": "Lit",
+      "title": "My Own Worst Enemy",
+      "display": "Lit - My Own Worst Enemy",
+      "categories": [
+        "1990"
+      ]
+    },
+    {
+      "artist": "Looking Glass",
+      "title": "Brandy",
+      "display": "Looking Glass - Brandy",
+      "categories": [
+        "1970"
+      ]
+    },
+    {
+      "artist": "Luke Bryan",
+      "title": "Country Girl",
+      "display": "Luke Bryan - Country Girl",
+      "categories": [
+        "country"
+      ]
+    },
+    {
+      "artist": "Luke Combs",
+      "title": "Ain't No Love In Oklahoma",
+      "display": "Luke Combs - Ain't No Love In Oklahoma",
+      "categories": [
+        "country"
+      ]
+    },
+    {
+      "artist": "Luke Combs",
+      "title": "Beer Never Broke My Heart",
+      "display": "Luke Combs - Beer Never Broke My Heart",
+      "categories": [
+        "country"
+      ]
+    },
+    {
+      "artist": "Mark Ronson",
+      "title": "Valerie",
+      "display": "Mark Ronson - Valerie",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Metallica",
+      "title": "Medley",
+      "display": "Metallica - Medley",
+      "categories": []
+    },
+    {
+      "artist": "Mötley Crüe",
+      "title": "Kickstart My Heart",
+      "display": "Mötley Crüe - Kickstart My Heart",
+      "categories": [
+        "1980"
+      ]
+    },
+    {
+      "artist": "Motörhead",
+      "title": "Ace of Spades",
+      "display": "Motörhead - Ace of Spades",
+      "categories": [
+        "1980"
+      ]
+    },
+    {
+      "artist": "My Chemical Romance",
+      "title": "Teenagers",
+      "display": "My Chemical Romance - Teenagers",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Nickelback",
+      "title": "How You Remind Me",
+      "display": "Nickelback - How You Remind Me",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Nirvana",
+      "title": "Smells Like Teen Spirit",
+      "display": "Nirvana - Smells Like Teen Spirit",
+      "categories": [
+        "1990"
+      ]
+    },
+    {
+      "artist": "Offspring",
+      "title": "Get A Job",
+      "display": "Offspring - Get A Job",
+      "categories": [
+        "1990"
+      ]
+    },
+    {
+      "artist": "One Direction",
+      "title": "What Makes You Beautiful",
+      "display": "One Direction - What Makes You Beautiful",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Outfield",
+      "title": "Your Love",
+      "display": "Outfield - Your Love",
+      "categories": [
+        "1980"
+      ]
+    },
+    {
+      "artist": "Paramore",
+      "title": "Ain't It Fun",
+      "display": "Paramore - Ain't It Fun",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Paramore",
+      "title": "Misery Business",
+      "display": "Paramore - Misery Business",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "P!nk",
+      "title": "Raise Your Glass",
+      "display": "P!nk - Raise Your Glass",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Post Malone",
+      "title": "I Had Some Help",
+      "display": "Post Malone - I Had Some Help",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Puddle Of Mudd",
+      "title": "She Hates Me",
+      "display": "Puddle Of Mudd - She Hates Me",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Rage Against The Machine",
+      "title": "Bulls on Parade",
+      "display": "Rage Against The Machine - Bulls on Parade",
+      "categories": [
+        "1990"
+      ]
+    },
+    {
+      "artist": "Rage Against The Machine",
+      "title": "Killing In The Name",
+      "display": "Rage Against The Machine - Killing In The Name",
+      "categories": [
+        "1990"
+      ]
+    },
+    {
+      "artist": "Rolling Stones",
+      "title": "Gimme Shelter",
+      "display": "Rolling Stones - Gimme Shelter",
+      "categories": [
+        "1970"
+      ]
+    },
+    {
+      "artist": "Shaboozey",
+      "title": "A Bar Song (Tipsy)",
+      "display": "Shaboozey - A Bar Song (Tipsy)",
+      "categories": [
+        "country"
+      ]
+    },
+    {
+      "artist": "Sublime",
+      "title": "Santeria",
+      "display": "Sublime - Santeria",
+      "categories": [
+        "1990"
+      ]
+    },
+    {
+      "artist": "System Of A Down",
+      "title": "Aerials",
+      "display": "System Of A Down - Aerials",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Taylor Swift",
+      "title": "Love Story",
+      "display": "Taylor Swift - Love Story",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Third Eye Blind",
+      "title": "Semi-Charmed Life",
+      "display": "Third Eye Blind - Semi-Charmed Life",
+      "categories": [
+        "1990"
+      ]
+    },
+    {
+      "artist": "Three Days Grace",
+      "title": "I Hate Everything About You",
+      "display": "Three Days Grace - I Hate Everything About You",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Tina Turner",
+      "title": "Proud Mary",
+      "display": "Tina Turner - Proud Mary",
+      "categories": [
+        "1970"
+      ]
+    },
+    {
+      "artist": "Tom Petty",
+      "title": "American Girl",
+      "display": "Tom Petty - American Girl",
+      "categories": [
+        "1970"
+      ]
+    },
+    {
+      "artist": "Tom Petty/Stevie Nicks",
+      "title": "Stop Dragging My Heart Around",
+      "display": "Tom Petty/Stevie Nicks - Stop Dragging My Heart Around",
+      "categories": [
+        "1980"
+      ]
+    },
+    {
+      "artist": "Twenty One Pilots",
+      "title": "Ride",
+      "display": "Twenty One Pilots - Ride",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "The Weeknd",
+      "title": "Blinding Lights",
+      "display": "The Weeknd - Blinding Lights",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Wheatus",
+      "title": "Teenage Dirtbag",
+      "display": "Wheatus - Teenage Dirtbag",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "Yellowcard",
+      "title": "Ocean Avenue",
+      "display": "Yellowcard - Ocean Avenue",
+      "categories": [
+        "2000"
+      ]
+    },
+    {
+      "artist": "3 Doors Down",
+      "title": "Kryptonite",
+      "display": "3 Doors Down - Kryptonite",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "3OH!3",
+      "title": "Don't Trust Me",
+      "display": "3OH!3 - Don't Trust Me",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "American Hi-Fi",
+      "title": "Flavor Of The Weak",
+      "display": "American Hi-Fi - Flavor Of The Weak",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Ashlee Simpson",
+      "title": "Pieces Of Me",
+      "display": "Ashlee Simpson - Pieces Of Me",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Billie Eilish",
+      "title": "Bad Guy",
+      "display": "Billie Eilish - Bad Guy",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Billie Eilish",
+      "title": "Birds Of A Feather",
+      "display": "Billie Eilish - Birds Of A Feather",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Billie Eilish",
+      "title": "Happier Than Ever",
+      "display": "Billie Eilish - Happier Than Ever",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Black Keys",
+      "title": "Gold On The Ceiling",
+      "display": "Black Keys - Gold On The Ceiling",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Black Keys",
+      "title": "Lonely Boy",
+      "display": "Black Keys - Lonely Boy",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Chainsmokers",
+      "title": "Don't Let Me Down",
+      "display": "Chainsmokers - Don't Let Me Down",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Chappell Roan",
+      "title": "Good Luck, Babe!",
+      "display": "Chappell Roan - Good Luck, Babe!",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Chevelle",
+      "title": "The Red",
+      "display": "Chevelle - The Red",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Darkness",
+      "title": "I Believe In A Thing Called Love",
+      "display": "Darkness - I Believe In A Thing Called Love",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Dropkick Murphys",
+      "title": "Shipping Up To Boston",
+      "display": "Dropkick Murphys - Shipping Up To Boston",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Gayle",
+      "title": "ABCDEFU",
+      "display": "Gayle - ABCDEFU",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Godsmack",
+      "title": "I Stand Alone",
+      "display": "Godsmack - I Stand Alone",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Green Day",
+      "title": "American Idiot",
+      "display": "Green Day - American Idiot",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Halsey",
+      "title": "Bad At Love",
+      "display": "Halsey - Bad At Love",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Hoobastank",
+      "title": "Crawling In The Dark",
+      "display": "Hoobastank - Crawling In The Dark",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Incubus",
+      "title": "Wish You Were Here",
+      "display": "Incubus - Wish You Were Here",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Katy Perry",
+      "title": "Hot and Cold",
+      "display": "Katy Perry - Hot and Cold",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Kelly Clarkson",
+      "title": "Since U Been Gone",
+      "display": "Kelly Clarkson - Since U Been Gone",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "The Killers",
+      "title": "All These Things That I've Done",
+      "display": "The Killers - All These Things That I've Done",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "The Killers",
+      "title": "When You Were Young",
+      "display": "The Killers - When You Were Young",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Kylie Minogue",
+      "title": "Can't Get You Outta My Head",
+      "display": "Kylie Minogue - Can't Get You Outta My Head",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Lady Gaga",
+      "title": "Bad Romance",
+      "display": "Lady Gaga - Bad Romance",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Lady Gaga",
+      "title": "Just Dance",
+      "display": "Lady Gaga - Just Dance",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Lady Gaga",
+      "title": "Shallow",
+      "display": "Lady Gaga - Shallow",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Linkin Park",
+      "title": "Papercut",
+      "display": "Linkin Park - Papercut",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Lola Young",
+      "title": "Messy",
+      "display": "Lola Young - Messy",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Nathaniel Rateliff",
+      "title": "S.O.B.",
+      "display": "Nathaniel Rateliff - S.O.B.",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Olivia Rodrigo",
+      "title": "Bad Idea Right?",
+      "display": "Olivia Rodrigo - Bad Idea Right?",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Olivia Rodrigo",
+      "title": "Brutal",
+      "display": "Olivia Rodrigo - Brutal",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "P!nk",
+      "title": "U + UR Hand",
+      "display": "P!nk - U + UR Hand",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Raconteurs",
+      "title": "Steady As She Goes",
+      "display": "Raconteurs - Steady As She Goes",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Sabrina Carpenter",
+      "title": "Espresso",
+      "display": "Sabrina Carpenter - Espresso",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Sheryl Crow",
+      "title": "If It Makes You Happy",
+      "display": "Sheryl Crow - If It Makes You Happy",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Shinedown",
+      "title": "Sound Of Madness",
+      "display": "Shinedown - Sound Of Madness",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Taylor Swift",
+      "title": "We Are Never Ever Getting Back Together",
+      "display": "Taylor Swift - We Are Never Ever Getting Back Together",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Tones and I",
+      "title": "Dance Monkey",
+      "display": "Tones and I - Dance Monkey",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "Weezer",
+      "title": "Hashpipe",
+      "display": "Weezer - Hashpipe",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "White Stripes",
+      "title": "7 Nation Army",
+      "display": "White Stripes - 7 Nation Army",
+      "categories": [
+        "additional"
+      ],
+      "era": "2000's-Present"
+    },
+    {
+      "artist": "311",
+      "title": "Beautiful Disaster",
+      "display": "311 - Beautiful Disaster",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Better Than Ezra",
+      "title": "Good",
+      "display": "Better Than Ezra - Good",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Blink 182",
+      "title": "Dammit",
+      "display": "Blink 182 - Dammit",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Blink 182",
+      "title": "The Rock Show",
+      "display": "Blink 182 - The Rock Show",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Blur",
+      "title": "Song 2",
+      "display": "Blur - Song 2",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Concrete Blonde",
+      "title": "Joey",
+      "display": "Concrete Blonde - Joey",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Cracker",
+      "title": "Low",
+      "display": "Cracker - Low",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Everclear",
+      "title": "Santa Monica",
+      "display": "Everclear - Santa Monica",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Flaming Lips",
+      "title": "She Don't Use Jelly",
+      "display": "Flaming Lips - She Don't Use Jelly",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Foo Fighters",
+      "title": "Everlong",
+      "display": "Foo Fighters - Everlong",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Foo Fighters",
+      "title": "Monkey Wrench",
+      "display": "Foo Fighters - Monkey Wrench",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Foo Fighters",
+      "title": "My Hero",
+      "display": "Foo Fighters - My Hero",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Fuel",
+      "title": "Hemorrhage",
+      "display": "Fuel - Hemorrhage",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Fuel",
+      "title": "Shimmer",
+      "display": "Fuel - Shimmer",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Garbage",
+      "title": "Only Happy When It Rains",
+      "display": "Garbage - Only Happy When It Rains",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Ginuwine",
+      "title": "Pony",
+      "display": "Ginuwine - Pony",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Green Day",
+      "title": "She",
+      "display": "Green Day - She",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "James",
+      "title": "Laid",
+      "display": "James - Laid",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Jane's Addiction",
+      "title": "Been Caught Stealing",
+      "display": "Jane's Addiction - Been Caught Stealing",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Neil Young",
+      "title": "Rockin' In A Free World",
+      "display": "Neil Young - Rockin' In A Free World",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Nirvana",
+      "title": "Breed",
+      "display": "Nirvana - Breed",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "No Doubt",
+      "title": "Just A Girl",
+      "display": "No Doubt - Just A Girl",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "No Doubt",
+      "title": "Spiderwebs",
+      "display": "No Doubt - Spiderwebs",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Oasis",
+      "title": "Wonderwall",
+      "display": "Oasis - Wonderwall",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Offspring",
+      "title": "Come Out And Play",
+      "display": "Offspring - Come Out And Play",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Pearl Jam",
+      "title": "Even Flow",
+      "display": "Pearl Jam - Even Flow",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Presidents Of The USA",
+      "title": "Lump",
+      "display": "Presidents Of The USA - Lump",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Smashing Pumpkins",
+      "title": "Bullet With Butterfly Wings",
+      "display": "Smashing Pumpkins - Bullet With Butterfly Wings",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Smashing Pumpkins",
+      "title": "Cherub Rock",
+      "display": "Smashing Pumpkins - Cherub Rock",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Smashing Pumpkins",
+      "title": "Zero",
+      "display": "Smashing Pumpkins - Zero",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Social Distortion",
+      "title": "Ball and Chain",
+      "display": "Social Distortion - Ball and Chain",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Soundgarden",
+      "title": "Spoonman",
+      "display": "Soundgarden - Spoonman",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Stone Temple Pilots",
+      "title": "Sex Type Thing",
+      "display": "Stone Temple Pilots - Sex Type Thing",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Sublime",
+      "title": "What I Got",
+      "display": "Sublime - What I Got",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Third Eye Blind",
+      "title": "Never Let You Go",
+      "display": "Third Eye Blind - Never Let You Go",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Toadies",
+      "title": "Possum Kingdom",
+      "display": "Toadies - Possum Kingdom",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Tom Petty",
+      "title": "Free Fallin'",
+      "display": "Tom Petty - Free Fallin'",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Tom Petty",
+      "title": "Mary Jane's Last Dance",
+      "display": "Tom Petty - Mary Jane's Last Dance",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Tool",
+      "title": "Sober",
+      "display": "Tool - Sober",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Tool",
+      "title": "Stinkfist",
+      "display": "Tool - Stinkfist",
+      "categories": [
+        "additional"
+      ],
+      "era": "1990's"
+    },
+    {
+      "artist": "Black Crowes",
+      "title": "She Talks To Angels",
+      "display": "Black Crowes - She Talks To Angels",
+      "categories": [
+        "additional"
+      ],
+      "era": "1980's"
+    },
+    {
+      "artist": "Bryan Adams",
+      "title": "Summer of '69",
+      "display": "Bryan Adams - Summer of '69",
+      "categories": [
+        "additional"
+      ],
+      "era": "1980's"
+    },
+    {
+      "artist": "The Cure",
+      "title": "Just Like Heaven",
+      "display": "The Cure - Just Like Heaven",
+      "categories": [
+        "additional"
+      ],
+      "era": "1980's"
+    },
+    {
+      "artist": "Guns N' Roses",
+      "title": "Mr. Brownstone",
+      "display": "Guns N' Roses - Mr. Brownstone",
+      "categories": [
+        "additional"
+      ],
+      "era": "1980's"
+    },
+    {
+      "artist": "Guns N' Roses",
+      "title": "Used To Love Her",
+      "display": "Guns N' Roses - Used To Love Her",
+      "categories": [
+        "additional"
+      ],
+      "era": "1980's"
+    },
+    {
+      "artist": "J. Geils Band",
+      "title": "Centerfold",
+      "display": "J. Geils Band - Centerfold",
+      "categories": [
+        "additional"
+      ],
+      "era": "1980's"
+    },
+    {
+      "artist": "Material Issue",
+      "title": "Valerie Loves Me",
+      "display": "Material Issue - Valerie Loves Me",
+      "categories": [
+        "additional"
+      ],
+      "era": "1980's"
+    },
+    {
+      "artist": "Men At Work",
+      "title": "Down Under",
+      "display": "Men At Work - Down Under",
+      "categories": [
+        "additional"
+      ],
+      "era": "1980's"
+    },
+    {
+      "artist": "Pixies",
+      "title": "Here Comes Your Man",
+      "display": "Pixies - Here Comes Your Man",
+      "categories": [
+        "additional"
+      ],
+      "era": "1980's"
+    },
+    {
+      "artist": "Pixies",
+      "title": "Monkey Gone To Heaven",
+      "display": "Pixies - Monkey Gone To Heaven",
+      "categories": [
+        "additional"
+      ],
+      "era": "1980's"
+    },
+    {
+      "artist": "Poison",
+      "title": "Talk Dirty To Me",
+      "display": "Poison - Talk Dirty To Me",
+      "categories": [
+        "additional"
+      ],
+      "era": "1980's"
+    },
+    {
+      "artist": "Rick Springfield",
+      "title": "Jessie's Girl",
+      "display": "Rick Springfield - Jessie's Girl",
+      "categories": [
+        "additional"
+      ],
+      "era": "1980's"
+    },
+    {
+      "artist": "Romantics",
+      "title": "What I Like About You",
+      "display": "Romantics - What I Like About You",
+      "categories": [
+        "additional"
+      ],
+      "era": "1980's"
+    },
+    {
+      "artist": "Skid Row",
+      "title": "18 And Life",
+      "display": "Skid Row - 18 And Life",
+      "categories": [
+        "additional"
+      ],
+      "era": "1980's"
+    },
+    {
+      "artist": "Alice Cooper",
+      "title": "Eighteen",
+      "display": "Alice Cooper - Eighteen",
+      "categories": [
+        "additional"
+      ],
+      "era": "1960's-1970's"
+    },
+    {
+      "artist": "The Beatles",
+      "title": "Helter Skelter",
+      "display": "The Beatles - Helter Skelter",
+      "categories": [
+        "additional"
+      ],
+      "era": "1960's-1970's"
+    },
+    {
+      "artist": "CCR",
+      "title": "Fortunate Son",
+      "display": "CCR - Fortunate Son",
+      "categories": [
+        "additional"
+      ],
+      "era": "1960's-1970's"
+    },
+    {
+      "artist": "Cheap Trick",
+      "title": "I Want You To Want Me",
+      "display": "Cheap Trick - I Want You To Want Me",
+      "categories": [
+        "additional"
+      ],
+      "era": "1960's-1970's"
+    },
+    {
+      "artist": "The Doors",
+      "title": "L.A. Woman",
+      "display": "The Doors - L.A. Woman",
+      "categories": [
+        "additional"
+      ],
+      "era": "1960's-1970's"
+    },
+    {
+      "artist": "The Doors",
+      "title": "Roadhouse Blues",
+      "display": "The Doors - Roadhouse Blues",
+      "categories": [
+        "additional"
+      ],
+      "era": "1960's-1970's"
+    },
+    {
+      "artist": "Fleetwood Mac",
+      "title": "Go Your Own Way",
+      "display": "Fleetwood Mac - Go Your Own Way",
+      "categories": [
+        "additional"
+      ],
+      "era": "1960's-1970's"
+    },
+    {
+      "artist": "Janis Joplin",
+      "title": "Me And Bobby McGee",
+      "display": "Janis Joplin - Me And Bobby McGee",
+      "categories": [
+        "additional"
+      ],
+      "era": "1960's-1970's"
+    },
+    {
+      "artist": "Jefferson Airplane",
+      "title": "White Rabbit",
+      "display": "Jefferson Airplane - White Rabbit",
+      "categories": [
+        "additional"
+      ],
+      "era": "1960's-1970's"
+    },
+    {
+      "artist": "Led Zeppelin",
+      "title": "Rock n' Roll",
+      "display": "Led Zeppelin - Rock n' Roll",
+      "categories": [
+        "additional"
+      ],
+      "era": "1960's-1970's"
+    },
+    {
+      "artist": "Led Zeppelin",
+      "title": "Whole Lotta Love",
+      "display": "Led Zeppelin - Whole Lotta Love",
+      "categories": [
+        "additional"
+      ],
+      "era": "1960's-1970's"
+    },
+    {
+      "artist": "Pink Floyd",
+      "title": "Young Lust",
+      "display": "Pink Floyd - Young Lust",
+      "categories": [
+        "additional"
+      ],
+      "era": "1960's-1970's"
+    },
+    {
+      "artist": "Van Halen",
+      "title": "Ain't Talkin' 'Bout Love",
+      "display": "Van Halen - Ain't Talkin' 'Bout Love",
+      "categories": [
+        "additional"
+      ],
+      "era": "1960's-1970's"
+    },
+    {
+      "artist": "The Who",
+      "title": "Baba O'Riley",
+      "display": "The Who - Baba O'Riley",
+      "categories": [
+        "additional"
+      ],
+      "era": "1960's-1970's"
+    },
+    {
+      "artist": "Chris Stapleton",
+      "title": "Tennessee Whiskey",
+      "display": "Chris Stapleton - Tennessee Whiskey",
+      "categories": [
+        "additional"
+      ],
+      "era": "Country"
+    },
+    {
+      "artist": "Johnny Cash",
+      "title": "Folsom Prison Blues",
+      "display": "Johnny Cash - Folsom Prison Blues",
+      "categories": [
+        "additional"
+      ],
+      "era": "Country"
+    },
+    {
+      "artist": "Johnny Cash",
+      "title": "Ring Of Fire",
+      "display": "Johnny Cash - Ring Of Fire",
+      "categories": [
+        "additional"
+      ],
+      "era": "Country"
+    },
+    {
+      "artist": "Miranda Lambert",
+      "title": "Gunpowder & Lead",
+      "display": "Miranda Lambert - Gunpowder & Lead",
+      "categories": [
+        "additional"
+      ],
+      "era": "Country"
+    },
+    {
+      "artist": "Miranda Lambert",
+      "title": "Mama's Broken Heart",
+      "display": "Miranda Lambert - Mama's Broken Heart",
+      "categories": [
+        "additional"
+      ],
+      "era": "Country"
+    },
+    {
+      "artist": "Morgan Wallen",
+      "title": "Whiskey Glasses",
+      "display": "Morgan Wallen - Whiskey Glasses",
+      "categories": [
+        "additional"
+      ],
+      "era": "Country"
+    },
+    {
+      "artist": "Zach Bryan",
+      "title": "Something In The Orange",
+      "display": "Zach Bryan - Something In The Orange",
+      "categories": [
+        "additional"
+      ],
+      "era": "Country"
+    }
+  ]
+}
