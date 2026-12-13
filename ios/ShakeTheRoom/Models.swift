@@ -76,3 +76,41 @@ struct BandInfo: Codable {
         links: [.init(title: "Website", url: Config.websiteURL)]
     )
 }
+
+struct Song: Codable, Hashable, Identifiable {
+    let artist: String
+    let title: String
+    let display: String
+    let categories: [String]
+    let era: String?
+    var id: String { display + categories.joined() }
+}
+
+struct SongFilter: Codable, Hashable, Identifiable {
+    let id: String
+    let label: String
+}
+
+struct SongsFeed: Codable {
+    let filters: [SongFilter]
+    let songs: [Song]
+}
+
+extension Show {
+    /// When the show ends, allowing for sets that run past midnight.
+    var endsAt: Date {
+        guard let startTime, let endTime else { return startsAt.addingTimeInterval(4 * 3600) }
+        func minutes(_ s: String) -> Int {
+            let p = s.split(separator: ":").compactMap { Int($0) }
+            return p.count == 2 ? p[0] * 60 + p[1] : 0
+        }
+        var length = minutes(endTime) - minutes(startTime)
+        if length <= 0 { length += 24 * 60 }
+        return startsAt.addingTimeInterval(TimeInterval(length * 60))
+    }
+
+    /// Requests are open from an hour before the show until it ends.
+    func requestsOpen(at date: Date = Date()) -> Bool {
+        startTime != nil && date >= startsAt.addingTimeInterval(-Config.requestsOpenBefore) && date < endsAt
+    }
+}

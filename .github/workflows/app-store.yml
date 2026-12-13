@@ -33,7 +33,7 @@ jobs:
         run: |
           mkdir -p ios/fastlane/screenshots/en-US
           git fetch --depth 1 origin screenshots
-          for f in 1-shows 2-show-detail 3-the-band 4-alerts; do
+          for f in 1-shows 2-show-detail 5-requests 3-the-band 4-alerts; do
             git show "origin/screenshots:$f.png" > "ios/fastlane/screenshots/en-US/$f.png"
           done
           sips -g pixelWidth -g pixelHeight ios/fastlane/screenshots/en-US/*.png

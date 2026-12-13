@@ -69,6 +69,7 @@ jobs:
           shot 2-show-detail -openFirstShow YES
           shot 3-the-band -startTab band
           shot 4-alerts -startTab alerts
+          shot 5-requests -startTab requests -requestsAlwaysOpen YES
       - name: Save screenshots to the "screenshots" branch
         run: |
           cd screenshots

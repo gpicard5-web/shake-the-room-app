@@ -24,6 +24,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.OpenInNew
+import androidx.compose.material.icons.automirrored.filled.QueueMusic
 import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
 import androidx.compose.material3.pulltorefresh.PullToRefreshBox
@@ -67,16 +68,17 @@ class MainActivity : ComponentActivity() {
         // Screenshot mode: --es startTab band|alerts, --ez openFirstShow true
         val startTab = intent.getStringExtra("startTab") ?: "shows"
         val openFirst = intent.getBooleanExtra("openFirstShow", false)
+        val requestsAlwaysOpen = intent.getBooleanExtra("requestsAlwaysOpen", false)
         setContent {
             MaterialTheme(colorScheme = StrColors) {
-                App(startTab, openFirst)
+                App(startTab, openFirst, requestsAlwaysOpen)
             }
         }
     }
 }
 
 @Composable
-fun App(startTab: String, openFirstShow: Boolean) {
+fun App(startTab: String, openFirstShow: Boolean, requestsAlwaysOpen: Boolean = false) {
     val context = LocalContext.current
     val repo = remember { Repository(context.applicationContext) }
     val scope = rememberCoroutineScope()
@@ -125,6 +127,7 @@ fun App(startTab: String, openFirstShow: Boolean) {
         bottomBar = {
             NavigationBar(containerColor = Color(0xFF121214)) {
                 TabItem("shows", "Shows", Icons.Filled.MusicNote, tab) { tab = it; selected = null }
+                TabItem("requests", "Requests", Icons.AutoMirrored.Filled.QueueMusic, tab) { tab = it; selected = null }
                 TabItem("band", "The Band", Icons.Filled.Groups, tab) { tab = it; selected = null }
                 TabItem("alerts", "Alerts", Icons.Filled.NotificationsActive, tab) { tab = it; selected = null }
             }
@@ -135,6 +138,7 @@ fun App(startTab: String, openFirstShow: Boolean) {
             when {
                 show != null -> ShowDetail(show) { selected = null }
                 tab == "band" -> BandScreen(band)
+                tab == "requests" -> RequestsScreen(shows, requestsAlwaysOpen)
                 tab == "alerts" -> AlertsScreen { scope.launch { Alerts.syncReminders(context, upcoming) } }
                 else -> ShowsScreen(upcoming, loading, error, updatedAt,
                     onRefresh = { scope.launch { refresh() } }, onOpen = { selected = it })

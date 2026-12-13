@@ -10,6 +10,7 @@ final class ShowStore {
 
     private(set) var shows: [Show] = []
     private(set) var band: BandInfo = .fallback
+    private(set) var songs: SongsFeed?
     private(set) var lastUpdated: Date?
     private(set) var isLoading = false
     private(set) var errorMessage: String?
@@ -52,6 +53,7 @@ final class ShowStore {
         do {
             async let showsData = fetch(Config.showsURL)
             async let bandData = fetch(Config.bandURL)
+            async let songsData = fetch(Config.songsURL)
 
             let data = try await showsData
             let feed = try decoder.decode(ShowsFeed.self, from: data)
@@ -63,6 +65,10 @@ final class ShowStore {
             if let data = try? await bandData, let info = try? decoder.decode(BandInfo.self, from: data) {
                 band = info
                 try? data.write(to: cacheDir.appendingPathComponent("band.json"))
+            }
+            if let data = try? await songsData, let feed = try? decoder.decode(SongsFeed.self, from: data) {
+                songs = feed
+                try? data.write(to: cacheDir.appendingPathComponent("songs.json"))
             }
         } catch {
             errorMessage = shows.isEmpty
@@ -91,5 +97,15 @@ final class ShowStore {
            let info = try? decoder.decode(BandInfo.self, from: data) {
             band = info
         }
+        if let data = try? Data(contentsOf: cacheDir.appendingPathComponent("songs.json")),
+           let feed = try? decoder.decode(SongsFeed.self, from: data) {
+            songs = feed
+        }
+    }
+
+    /// The show taking requests right now, if any.
+    var showTakingRequests: Show? {
+        if UserDefaults.standard.bool(forKey: "requestsAlwaysOpen") { return upcoming.first }
+        return shows.first { $0.requestsOpen() }
     }
 }

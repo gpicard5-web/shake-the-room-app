@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct RootView: View {
-    /// Launch with `-startTab band` (or `alerts`) to open on another tab;
+    /// Launch with `-startTab band` (or `requests`, `alerts`) to open on another tab;
     /// used for taking screenshots.
     @State private var tab = UserDefaults.standard.string(forKey: "startTab") ?? "shows"
 
@@ -10,6 +10,9 @@ struct RootView: View {
             ShowsView()
                 .tabItem { Label("Shows", systemImage: "music.mic") }
                 .tag("shows")
+            RequestsView()
+                .tabItem { Label("Requests", systemImage: "music.note.list") }
+                .tag("requests")
             AboutView()
                 .tabItem { Label("The Band", systemImage: "person.3.fill") }
                 .tag("band")

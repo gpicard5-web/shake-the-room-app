@@ -22,4 +22,5 @@ shot 1-shows
 shot 2-show-detail --ez openFirstShow true
 shot 3-the-band --es startTab band
 shot 4-alerts --es startTab alerts
+shot 5-requests --es startTab requests --ez requestsAlwaysOpen true
 ls -la "$OUT"
