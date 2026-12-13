@@ -133,11 +133,12 @@ fun RequestsScreen(shows: List<Show>, alwaysOpen: Boolean) {
 
     val upcoming = Repository.upcoming(shows)
     val live = if (alwaysOpen) upcoming.firstOrNull() else shows.firstOrNull { it.requestsOpen(now) }
-    val all = feed?.songs.orEmpty()
+    // Only the regular setlist can be requested, not the "additional" songs.
+    val all = feed?.songs.orEmpty().filter { "additional" !in it.categories }
     val q = search.trim().lowercase()
     val list = when {
         q.isNotEmpty() -> all.filter { it.display.lowercase().contains(q) }
-        filter == "all" -> all.filter { "additional" !in it.categories }
+        filter == "all" -> all
         else -> all.filter { filter in it.categories }
     }
 
@@ -179,7 +180,7 @@ fun RequestsScreen(shows: List<Show>, alwaysOpen: Boolean) {
         }
         item {
             LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                items(feed?.filters?.ifEmpty { null } ?: listOf(SongFilter("all", "All"))) { f ->
+                items((feed?.filters?.ifEmpty { null } ?: listOf(SongFilter("all", "All"))).filter { it.id != "additional" }) { f ->
                     Text(f.label, fontWeight = FontWeight.SemiBold, color = Color.White,
                         modifier = Modifier.clip(RoundedCornerShape(50))
                             .background(if (filter == f.id) Pink else Color.White.copy(alpha = 0.08f))
@@ -188,10 +189,6 @@ fun RequestsScreen(shows: List<Show>, alwaysOpen: Boolean) {
             }
         }
         item { Text("${list.size} ${if (list.size == 1) "song" else "songs"}", color = Color(0xFF9A9AA0), fontSize = 13.sp) }
-        if (filter == "additional" && q.isEmpty()) item {
-            Text("Not played regularly, but these have all been in our setlist over the years and occasionally make an appearance!",
-                color = Color(0xFF9A9AA0), fontSize = 13.sp)
-        }
         items(list, key = { it.display + it.categories.joinToString() }) { song ->
             Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Color(0xFF1C1C1E)).padding(horizontal = 14.dp, vertical = 10.dp),
                 verticalAlignment = Alignment.CenterVertically) {

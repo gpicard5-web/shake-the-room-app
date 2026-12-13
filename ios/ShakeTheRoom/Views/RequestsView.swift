@@ -49,10 +49,6 @@ struct RequestsView: View {
                         }
                     } header: {
                         Text("\(filtered.count) \(filtered.count == 1 ? "song" : "songs")")
-                    } footer: {
-                        if filter == "additional" {
-                            Text("Not played regularly, but these have all been in our setlist over the years and occasionally make an appearance!")
-                        }
                     }
                 }
             }
@@ -90,7 +86,7 @@ struct RequestsView: View {
     private var filterChips: some View {
         ScrollView(.horizontal, showsIndicators: false) {
             HStack(spacing: 8) {
-                ForEach(store.songs?.filters ?? [SongFilter(id: "all", label: "All")]) { f in
+                ForEach((store.songs?.filters ?? [SongFilter(id: "all", label: "All")]).filter { $0.id != "additional" }) { f in
                     Button(f.label) { filter = f.id }
                         .font(.subheadline.weight(.semibold))
                         .padding(.horizontal, 14).padding(.vertical, 8)
@@ -128,15 +124,11 @@ struct RequestsView: View {
     }
 
     private var filtered: [Song] {
-        let all = store.songs?.songs ?? []
-        let byFilter: [Song]
-        switch filter {
-        case "all": byFilter = all.filter { !$0.categories.contains("additional") }
-        default: byFilter = all.filter { $0.categories.contains(filter) }
-        }
+        // Only the regular setlist can be requested, not the "additional" songs.
+        let all = (store.songs?.songs ?? []).filter { !$0.categories.contains("additional") }
+        let byFilter = filter == "all" ? all : all.filter { $0.categories.contains(filter) }
         let q = search.trimmingCharacters(in: .whitespaces).lowercased()
         guard !q.isEmpty else { return byFilter }
-        // Searching looks through every song, including the additional list.
         return all.filter { $0.display.lowercased().contains(q) }
     }
 
