@@ -16,6 +16,12 @@ struct ShowsView: View {
                         .listRowBackground(Color.clear)
                 }
 
+                if let next = nextShow {
+                    Section {
+                        CountdownCard(show: next) { path = [next] }
+                    }
+                }
+
                 if notificationsUndecided {
                     Section {
                         EnableAlertsCard {
@@ -55,6 +61,13 @@ struct ShowsView: View {
                 }
             }
         }
+    }
+
+    /// The next show with a set start time, or still running (shows count
+    /// as "on" for three hours after they start).
+    private var nextShow: Show? {
+        let cutoff = Date().addingTimeInterval(-3 * 3600)
+        return store.upcoming.first { $0.startTime != nil && $0.startsAt > cutoff }
     }
 
     @ViewBuilder private var emptyState: some View {

@@ -178,6 +178,7 @@ fun ShowsScreen(shows: List<Show>, loading: Boolean, error: String?, updatedAt: 
         LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp)) {
             item { Logo(Modifier.padding(vertical = 8.dp)) }
+            nextShow(shows)?.let { next -> item { CountdownCard(next) { onOpen(next) } } }
             if (needsPermission && Build.VERSION.SDK_INT >= 33) {
                 item { EnableAlertsCard { launcher.launch(Manifest.permission.POST_NOTIFICATIONS) } }
             }
