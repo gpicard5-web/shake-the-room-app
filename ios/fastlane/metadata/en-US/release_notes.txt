@@ -1,0 +1,4 @@
+New in this version:
+
+• Countdown: see the days, hours and minutes until the next Shake The Room show, right at the top of the Shows list.
+• Song Requests: browse the band's setlist, and starting an hour before each show, tap Request to send a song straight to the band.

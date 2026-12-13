@@ -62,7 +62,7 @@ platform :ios do
     deliver(
       api_key: api_key,
       app_identifier: "com.shaketheroomband.app",
-      app_version: "1.0",
+      app_version: ENV.fetch("APP_VERSION"),
       platform: "ios",
       skip_binary_upload: true,
       metadata_path: "./fastlane/metadata",

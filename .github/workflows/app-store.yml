@@ -23,8 +23,11 @@ jobs:
       ASC_KEY_ID: MTZMPR96MH
       ASC_ISSUER_ID: 906e8a55-61cb-4553-a406-14c75f852ccb
       SUBMIT: ${{ inputs.submit }}
+      # The version being released, taken from ios/project.yml (MARKETING_VERSION).
     steps:
       - uses: actions/checkout@v4
+      - name: Read the app version
+        run: echo "APP_VERSION=$(grep -E '^\s+MARKETING_VERSION:' ios/project.yml | sed -E 's/.*"([^"]+)".*/\1/')" >> "$GITHUB_ENV"
       - name: Check the privacy policy page is live
         if: ${{ !inputs.status_only }}
         run: curl -fsS -o /dev/null -w "privacy page HTTP %{http_code}\n" https://gpicard5-web.github.io/shake-the-room-app/privacy.html
