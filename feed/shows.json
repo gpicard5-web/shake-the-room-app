@@ -1,6 +1,6 @@
 {
   "source": "https://www.shaketheroomband.com/shows.html",
-  "updatedAt": "2026-12-14T07:00:52.147Z",
+  "updatedAt": "2026-12-15T03:57:35.707Z",
   "shows": [
     {
       "id": "2026-12-18-the-renegade",
@@ -597,15 +597,15 @@
       "tbd": false
     },
     {
-      "id": "2027-12-31-tbd",
+      "id": "2027-12-31-the-jetty",
       "date": "2027-12-31",
-      "startTime": null,
-      "endTime": null,
-      "startsAt": "2027-12-31T00:00:00-05:00",
+      "startTime": "17:00",
+      "endTime": "20:00",
+      "startsAt": "2027-12-31T17:00:00-05:00",
       "timeZone": "America/New_York",
-      "venue": "TBD",
-      "location": "TBD",
-      "tbd": true
+      "venue": "The Jetty",
+      "location": "Kent Island, MD",
+      "tbd": false
     }
   ],
   "knownIds": [
