@@ -1,6 +1,6 @@
 {
   "source": "https://www.shaketheroomband.com/shows.html",
-  "updatedAt": "2026-12-15T03:57:35.707Z",
+  "updatedAt": "2026-12-17T19:53:21.015Z",
   "shows": [
     {
       "id": "2026-12-18-the-renegade",
@@ -110,6 +110,17 @@
       "timeZone": "America/New_York",
       "venue": "Beach Barrels",
       "location": "Ocean City, MD",
+      "tbd": true
+    },
+    {
+      "id": "2027-01-31-venue",
+      "date": "2027-01-31",
+      "startTime": null,
+      "endTime": null,
+      "startsAt": "2027-01-31T00:00:00-05:00",
+      "timeZone": "America/New_York",
+      "venue": "Venue",
+      "location": "City/State TBD",
       "tbd": true
     },
     {
@@ -619,6 +630,7 @@
     "2027-01-23-massanutten",
     "2027-01-29-fish-head",
     "2027-01-30-beach-barrels",
+    "2027-01-31-venue",
     "2027-02-06-jojo-s",
     "2027-02-12-red-men-club",
     "2027-02-13-cancun-cantina",
