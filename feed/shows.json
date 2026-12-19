@@ -1,18 +1,7 @@
 {
   "source": "https://www.shaketheroomband.com/shows.html",
-  "updatedAt": "2026-12-17T19:53:21.015Z",
+  "updatedAt": "2026-12-19T15:21:13.297Z",
   "shows": [
-    {
-      "id": "2026-12-18-the-renegade",
-      "date": "2026-12-18",
-      "startTime": "22:00",
-      "endTime": "01:30",
-      "startsAt": "2026-12-18T22:00:00-05:00",
-      "timeZone": "America/New_York",
-      "venue": "The Renegade",
-      "location": "Arlington, VA",
-      "tbd": false
-    },
     {
       "id": "2026-12-19-caddies",
       "date": "2026-12-19",
