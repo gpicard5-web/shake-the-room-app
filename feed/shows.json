@@ -1,18 +1,7 @@
 {
   "source": "https://www.shaketheroomband.com/shows.html",
-  "updatedAt": "2026-12-19T15:21:13.297Z",
+  "updatedAt": "2026-12-20T13:00:59.098Z",
   "shows": [
-    {
-      "id": "2026-12-19-caddies",
-      "date": "2026-12-19",
-      "startTime": "22:00",
-      "endTime": "01:30",
-      "startsAt": "2026-12-19T22:00:00-05:00",
-      "timeZone": "America/New_York",
-      "venue": "Caddies",
-      "location": "Bethesda, MD",
-      "tbd": false
-    },
     {
       "id": "2026-12-31-the-jetty",
       "date": "2026-12-31",
