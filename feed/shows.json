@@ -1,6 +1,6 @@
 {
   "source": "https://www.shaketheroomband.com/shows.html",
-  "updatedAt": "2026-12-20T13:00:59.098Z",
+  "updatedAt": "2026-12-30T22:18:41.940Z",
   "shows": [
     {
       "id": "2026-12-31-the-jetty",
@@ -91,24 +91,13 @@
       "tbd": true
     },
     {
-      "id": "2027-01-31-venue",
-      "date": "2027-01-31",
-      "startTime": null,
-      "endTime": null,
-      "startsAt": "2027-01-31T00:00:00-05:00",
-      "timeZone": "America/New_York",
-      "venue": "Venue",
-      "location": "City/State TBD",
-      "tbd": true
-    },
-    {
-      "id": "2027-02-06-jojo-s",
+      "id": "2027-02-06-jojo-039-s",
       "date": "2027-02-06",
       "startTime": "21:00",
       "endTime": "00:00",
       "startsAt": "2027-02-06T21:00:00-05:00",
       "timeZone": "America/New_York",
-      "venue": "Jojo's",
+      "venue": "Jojo&#039;S",
       "location": "Frederick, MD",
       "tbd": false
     },
@@ -146,13 +135,13 @@
       "tbd": false
     },
     {
-      "id": "2027-03-13-fager-s-island",
+      "id": "2027-03-13-fager-039-s-island",
       "date": "2027-03-13",
       "startTime": "21:30",
       "endTime": "01:30",
       "startsAt": "2027-03-13T21:30:00-05:00",
       "timeZone": "America/New_York",
-      "venue": "Fager's Island",
+      "venue": "Fager&#039;S Island",
       "location": "Ocean City, MD",
       "tbd": false
     },
@@ -165,6 +154,17 @@
       "timeZone": "America/New_York",
       "venue": "The Jetty",
       "location": "Kent Island, MD",
+      "tbd": false
+    },
+    {
+      "id": "2027-03-27-the-renegade",
+      "date": "2027-03-27",
+      "startTime": "22:00",
+      "endTime": "01:30",
+      "startsAt": "2027-03-27T22:00:00-04:00",
+      "timeZone": "America/New_York",
+      "venue": "The Renegade",
+      "location": "Arlington, VA",
       "tbd": false
     },
     {
@@ -201,24 +201,24 @@
       "tbd": false
     },
     {
-      "id": "2027-04-23-fager-s-island",
+      "id": "2027-04-23-fager-039-s-island",
       "date": "2027-04-23",
       "startTime": "21:30",
       "endTime": "01:30",
       "startsAt": "2027-04-23T21:30:00-04:00",
       "timeZone": "America/New_York",
-      "venue": "Fager's Island",
+      "venue": "Fager&#039;S Island",
       "location": "Ocean City, MD",
       "tbd": false
     },
     {
-      "id": "2027-04-24-fager-s-island",
+      "id": "2027-04-24-fager-039-s-island",
       "date": "2027-04-24",
       "startTime": "21:30",
       "endTime": "01:30",
       "startsAt": "2027-04-24T21:30:00-04:00",
       "timeZone": "America/New_York",
-      "venue": "Fager's Island",
+      "venue": "Fager&#039;S Island",
       "location": "Ocean City, MD",
       "tbd": false
     },
@@ -234,24 +234,24 @@
       "tbd": false
     },
     {
-      "id": "2027-05-21-fager-s-island",
+      "id": "2027-05-21-fager-039-s-island",
       "date": "2027-05-21",
       "startTime": "21:30",
       "endTime": "01:30",
       "startsAt": "2027-05-21T21:30:00-04:00",
       "timeZone": "America/New_York",
-      "venue": "Fager's Island",
+      "venue": "Fager&#039;S Island",
       "location": "Ocean City, MD",
       "tbd": false
     },
     {
-      "id": "2027-05-22-fager-s-island",
+      "id": "2027-05-22-fager-039-s-island",
       "date": "2027-05-22",
       "startTime": "21:30",
       "endTime": "01:30",
       "startsAt": "2027-05-22T21:30:00-04:00",
       "timeZone": "America/New_York",
-      "venue": "Fager's Island",
+      "venue": "Fager&#039;S Island",
       "location": "Ocean City, MD",
       "tbd": false
     },
@@ -311,24 +311,24 @@
       "tbd": false
     },
     {
-      "id": "2027-06-18-fager-s-island",
+      "id": "2027-06-18-fager-039-s-island",
       "date": "2027-06-18",
       "startTime": "21:30",
       "endTime": "01:30",
       "startsAt": "2027-06-18T21:30:00-04:00",
       "timeZone": "America/New_York",
-      "venue": "Fager's Island",
+      "venue": "Fager&#039;S Island",
       "location": "Ocean City, MD",
       "tbd": false
     },
     {
-      "id": "2027-06-19-fager-s-island",
+      "id": "2027-06-19-fager-039-s-island",
       "date": "2027-06-19",
       "startTime": "21:30",
       "endTime": "01:30",
       "startsAt": "2027-06-19T21:30:00-04:00",
       "timeZone": "America/New_York",
-      "venue": "Fager's Island",
+      "venue": "Fager&#039;S Island",
       "location": "Ocean City, MD",
       "tbd": false
     },
@@ -344,24 +344,24 @@
       "tbd": false
     },
     {
-      "id": "2027-07-23-fager-s-island",
+      "id": "2027-07-23-fager-039-s-island",
       "date": "2027-07-23",
       "startTime": "21:30",
       "endTime": "01:30",
       "startsAt": "2027-07-23T21:30:00-04:00",
       "timeZone": "America/New_York",
-      "venue": "Fager's Island",
+      "venue": "Fager&#039;S Island",
       "location": "Ocean City, MD",
       "tbd": false
     },
     {
-      "id": "2027-07-24-fager-s-island",
+      "id": "2027-07-24-fager-039-s-island",
       "date": "2027-07-24",
       "startTime": "21:30",
       "endTime": "01:30",
       "startsAt": "2027-07-24T21:30:00-04:00",
       "timeZone": "America/New_York",
-      "venue": "Fager's Island",
+      "venue": "Fager&#039;S Island",
       "location": "Ocean City, MD",
       "tbd": false
     },
@@ -388,35 +388,35 @@
       "tbd": false
     },
     {
-      "id": "2027-08-07-jojo-s",
+      "id": "2027-08-07-jojo-039-s",
       "date": "2027-08-07",
       "startTime": "21:00",
       "endTime": "00:00",
       "startsAt": "2027-08-07T21:00:00-04:00",
       "timeZone": "America/New_York",
-      "venue": "Jojo's",
+      "venue": "Jojo&#039;S",
       "location": "Frederick, MD",
       "tbd": false
     },
     {
-      "id": "2027-08-13-fager-s-island",
+      "id": "2027-08-13-fager-039-s-island",
       "date": "2027-08-13",
       "startTime": "21:30",
       "endTime": "01:30",
       "startsAt": "2027-08-13T21:30:00-04:00",
       "timeZone": "America/New_York",
-      "venue": "Fager's Island",
+      "venue": "Fager&#039;S Island",
       "location": "Ocean City, MD",
       "tbd": false
     },
     {
-      "id": "2027-08-14-fager-s-island",
+      "id": "2027-08-14-fager-039-s-island",
       "date": "2027-08-14",
       "startTime": "21:30",
       "endTime": "01:30",
       "startsAt": "2027-08-14T21:30:00-04:00",
       "timeZone": "America/New_York",
-      "venue": "Fager's Island",
+      "venue": "Fager&#039;S Island",
       "location": "Ocean City, MD",
       "tbd": false
     },
@@ -465,13 +465,13 @@
       "tbd": false
     },
     {
-      "id": "2027-09-24-fager-s-island",
+      "id": "2027-09-24-fager-039-s-island",
       "date": "2027-09-24",
       "startTime": "21:30",
       "endTime": "01:30",
       "startsAt": "2027-09-24T21:30:00-04:00",
       "timeZone": "America/New_York",
-      "venue": "Fager's Island",
+      "venue": "Fager&#039;S Island",
       "location": "Ocean City, MD",
       "tbd": false
     },
@@ -509,13 +509,13 @@
       "tbd": false
     },
     {
-      "id": "2027-10-23-fager-s-island",
+      "id": "2027-10-23-fager-039-s-island",
       "date": "2027-10-23",
       "startTime": "21:30",
       "endTime": "01:30",
       "startsAt": "2027-10-23T21:30:00-04:00",
       "timeZone": "America/New_York",
-      "venue": "Fager's Island",
+      "venue": "Fager&#039;S Island",
       "location": "Ocean City, MD",
       "tbd": false
     },
@@ -531,13 +531,13 @@
       "tbd": false
     },
     {
-      "id": "2027-11-13-jojo-s",
+      "id": "2027-11-13-jojo-039-s",
       "date": "2027-11-13",
       "startTime": "21:00",
       "endTime": "00:00",
       "startsAt": "2027-11-13T21:00:00-05:00",
       "timeZone": "America/New_York",
-      "venue": "Jojo's",
+      "venue": "Jojo&#039;S",
       "location": "Frederick, MD",
       "tbd": false
     },
@@ -586,15 +586,15 @@
       "tbd": false
     },
     {
-      "id": "2027-12-31-the-jetty",
+      "id": "2027-12-31-tbd",
       "date": "2027-12-31",
-      "startTime": "17:00",
-      "endTime": "20:00",
-      "startsAt": "2027-12-31T17:00:00-05:00",
+      "startTime": null,
+      "endTime": null,
+      "startsAt": "2027-12-31T00:00:00-05:00",
       "timeZone": "America/New_York",
-      "venue": "The Jetty",
-      "location": "Kent Island, MD",
-      "tbd": false
+      "venue": "TBD",
+      "location": "City/State TBD",
+      "tbd": true
     }
   ],
   "knownIds": [
@@ -609,19 +609,26 @@
     "2027-01-29-fish-head",
     "2027-01-30-beach-barrels",
     "2027-01-31-venue",
+    "2027-02-06-jojo-039-s",
     "2027-02-06-jojo-s",
     "2027-02-12-red-men-club",
     "2027-02-13-cancun-cantina",
     "2027-03-12-barebones",
+    "2027-03-13-fager-039-s-island",
     "2027-03-13-fager-s-island",
     "2027-03-19-the-jetty",
+    "2027-03-27-the-renegade",
     "2027-04-02-caddies",
     "2027-04-10-cancun-cantina",
     "2027-04-18-fallston-barrel-house",
+    "2027-04-23-fager-039-s-island",
     "2027-04-23-fager-s-island",
+    "2027-04-24-fager-039-s-island",
     "2027-04-24-fager-s-island",
     "2027-05-08-bonanza-extravaganza",
+    "2027-05-21-fager-039-s-island",
     "2027-05-21-fager-s-island",
+    "2027-05-22-fager-039-s-island",
     "2027-05-22-fager-s-island",
     "2027-05-28-the-jetty",
     "2027-05-29-fish-head",
@@ -629,26 +636,36 @@
     "2027-06-05-private-event-n-a",
     "2027-06-11-caddies",
     "2027-06-12-cancun-cantina",
+    "2027-06-18-fager-039-s-island",
     "2027-06-18-fager-s-island",
+    "2027-06-19-fager-039-s-island",
     "2027-06-19-fager-s-island",
     "2027-07-03-private-event",
+    "2027-07-23-fager-039-s-island",
     "2027-07-23-fager-s-island",
+    "2027-07-24-fager-039-s-island",
     "2027-07-24-fager-s-island",
     "2027-07-30-the-jetty",
     "2027-07-31-nova-live",
+    "2027-08-07-jojo-039-s",
     "2027-08-07-jojo-s",
+    "2027-08-13-fager-039-s-island",
     "2027-08-13-fager-s-island",
+    "2027-08-14-fager-039-s-island",
     "2027-08-14-fager-s-island",
     "2027-08-27-frederick-road-friday",
     "2027-09-10-red-men-club",
     "2027-09-11-caddies",
     "2027-09-18-cancun-cantina",
+    "2027-09-24-fager-039-s-island",
     "2027-09-24-fager-s-island",
     "2027-09-25-island-green",
     "2027-10-01-barebones",
     "2027-10-22-caddies",
+    "2027-10-23-fager-039-s-island",
     "2027-10-23-fager-s-island",
     "2027-10-29-the-jetty",
+    "2027-11-13-jojo-039-s",
     "2027-11-13-jojo-s",
     "2027-11-20-cancun-cantina",
     "2027-12-10-red-men-club",
