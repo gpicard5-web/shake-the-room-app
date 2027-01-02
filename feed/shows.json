@@ -1,18 +1,7 @@
 {
   "source": "https://www.shaketheroomband.com/shows.html",
-  "updatedAt": "2027-01-01T13:52:31.470Z",
+  "updatedAt": "2027-01-02T16:30:18.176Z",
   "shows": [
-    {
-      "id": "2027-01-01-purple-moose",
-      "date": "2027-01-01",
-      "startTime": "21:00",
-      "endTime": "01:00",
-      "startsAt": "2027-01-01T21:00:00-05:00",
-      "timeZone": "America/New_York",
-      "venue": "Purple Moose",
-      "location": "Ocean City, MD",
-      "tbd": false
-    },
     {
       "id": "2027-01-02-purple-moose",
       "date": "2027-01-02",
